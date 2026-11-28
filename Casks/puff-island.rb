@@ -4,7 +4,7 @@ cask "puff-island" do
 
   url "https://github.com/dmytromelinevskyi/Puff-releases/releases/download/v#{version}/Puff-#{version}.zip"
   name "Puff Island"
-  desc "Pixel pet living in an island at the Mac's notch"
+  desc "Pixel pet living in an island at the notch"
   homepage "https://dmytromelinevskyi.github.io/puff-island-site/"
 
   livecheck do
@@ -14,7 +14,7 @@ cask "puff-island" do
 
   # Puff updates itself.
   auto_updates true
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Puff.app"
 
@@ -25,8 +25,8 @@ cask "puff-island" do
     "~/Library/Caches/app.puff.focuspet",
     "~/Library/Caches/Puff",
     "~/Library/HTTPStorages/app.puff.focuspet",
-    "~/Library/HTTPStorages/Puff",
     "~/Library/HTTPStorages/app.puff.focuspet.binarycookies",
+    "~/Library/HTTPStorages/Puff",
     "~/Library/HTTPStorages/Puff.binarycookies",
     "~/Library/Preferences/app.puff.focuspet.plist",
   ]
