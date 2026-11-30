@@ -1,6 +1,6 @@
 cask "puff-island" do
-  version "0.49"
-  sha256 "b81496bc6ef43513a12bec6dc96204db06eeb3abca4233e6c7e20b8f76cb9adb"
+  version "0.50"
+  sha256 "160f2325dde000372e03e5ec40219a207ead26e8d9ec5170d8a62bcd7bd5b0cd"
 
   url "https://github.com/dmytromelinevskyi/Puff-releases/releases/download/v#{version}/Puff-#{version}.zip"
   name "Puff Island"
