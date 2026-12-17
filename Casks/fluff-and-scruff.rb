@@ -18,16 +18,16 @@ cask "fluff-and-scruff" do
 
   app "Fluff & Scruff.app"
 
-  uninstall quit: "app.puff.focuspet"
+  uninstall quit: "app.fluffandscruff.mac"
 
   zap trash: [
-    "~/Library/Application Support/Puff",
-    "~/Library/Caches/app.puff.focuspet",
-    "~/Library/Caches/Puff",
-    "~/Library/HTTPStorages/app.puff.focuspet",
-    "~/Library/HTTPStorages/app.puff.focuspet.binarycookies",
-    "~/Library/HTTPStorages/Puff",
-    "~/Library/HTTPStorages/Puff.binarycookies",
-    "~/Library/Preferences/app.puff.focuspet.plist",
+    "~/Library/Application Support/Fluff & Scruff",
+    "~/Library/Caches/app.fluffandscruff.mac",
+    "~/Library/Caches/Fluff & Scruff",
+    "~/Library/HTTPStorages/app.fluffandscruff.mac",
+    "~/Library/HTTPStorages/app.fluffandscruff.mac.binarycookies",
+    "~/Library/HTTPStorages/Fluff & Scruff",
+    "~/Library/HTTPStorages/Fluff & Scruff.binarycookies",
+    "~/Library/Preferences/app.fluffandscruff.mac.plist",
   ]
 end
