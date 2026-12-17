@@ -1,22 +1,22 @@
-cask "puff-island" do
-  version "1.1.1"
-  sha256 "5f6382749c69386e817a341ad343064c507b4529a2cb6ddea63106cbf422ea38"
+cask "fluff-and-scruff" do
+  version "1.1.2"
+  sha256 "d02db5567176eb8f8106953f01d2b28072aff9f40028b0327b733d087b222a73"
 
-  url "https://github.com/dmytromelinevskyi/Puff-releases/releases/download/v#{version}/Puff-#{version}.zip"
-  name "Puff Island"
+  url "https://github.com/dmytromelinevskyi/fluff-and-scruff-releases/releases/download/v#{version}/Fluff-and-Scruff-#{version}.zip"
+  name "Fluff & Scruff"
   desc "Pixel pet living in an island at the notch"
-  homepage "https://dmytromelinevskyi.github.io/puff-island-site/"
+  homepage "https://dmytromelinevskyi.github.io/fluff-and-scruff/"
 
   livecheck do
     url :url
     strategy :github_latest
   end
 
-  # Puff updates itself.
+  # It updates itself.
   auto_updates true
   depends_on macos: :sonoma
 
-  app "Puff.app"
+  app "Fluff & Scruff.app"
 
   uninstall quit: "app.puff.focuspet"
 

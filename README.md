@@ -1,9 +1,9 @@
-# Puff Island for Homebrew
+# Fluff & Scruff for Homebrew
 
-[Puff Island](https://dmytromelinevskyi.github.io/puff-island-site/) is a free pixel pet that lives in an island at your Mac's notch.
+[Fluff & Scruff](https://dmytromelinevskyi.github.io/fluff-and-scruff/) is a free pixel pet that lives in an island at your Mac's notch.
 
 ```bash
-brew install --cask dmytromelinevskyi/tap/puff-island
+brew install --cask dmytromelinevskyi/tap/fluff-and-scruff
 ```
 
-Puff updates itself. To remove it: `brew uninstall --cask puff-island` (add `--zap` to delete its settings too).
+Fluff updates itself. To remove it: `brew uninstall --cask fluff-and-scruff` (add `--zap` to delete its settings too).
