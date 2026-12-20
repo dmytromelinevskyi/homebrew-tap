@@ -1,6 +1,6 @@
 cask "fluff-and-scruff" do
-  version "1.3.4"
-  sha256 "2ba5e66a4dc406d3ab367567c79c4aec915e22a7e28764334eee00bd9d7ecee1"
+  version "1.3.5"
+  sha256 "f0e2b1788fb5f666253ea7d975e33c8c0ea835056e974cc40107e4b0d789436f"
 
   url "https://github.com/dmytromelinevskyi/fluff-and-scruff-releases/releases/download/v#{version}/Fluff-and-Scruff-#{version}.zip"
   name "Fluff & Scruff"
