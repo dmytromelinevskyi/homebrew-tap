@@ -5,7 +5,7 @@ cask "fluff-and-scruff" do
   url "https://github.com/dmytromelinevskyi/fluff-and-scruff-releases/releases/download/v#{version}/Fluff-and-Scruff-#{version}.zip"
   name "Fluff & Scruff"
   desc "Pixel pet living in an island at the notch"
-  homepage "https://dmytromelinevskyi.github.io/fluff-and-scruff/"
+  homepage "https://fluffandscruff.app/"
 
   livecheck do
     url :url
